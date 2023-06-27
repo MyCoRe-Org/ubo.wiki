@@ -31,7 +31,7 @@ Alle Container entfernen, die Version in der docker-compose auf 12 stellen und d
 ```
 docker-compose down
 vim docker-compose.yml
-docker-compose up -d ubo-db
+docker-compose up -d db
 ```
 
 Warten bis die Datenbank neu gestartet ist und anschließen das Backup neu einspielen.
